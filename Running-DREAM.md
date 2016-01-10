@@ -7,4 +7,4 @@ You will need to provide DREAM with an [input file](https://github.com/az-hasan/
 
 
 ### Database
-Since DREAM uses the [rdf3x-0.3.8] engine, any database you use must be loadable and query-able by rdf3x. We have provided you with a small test database called [RDFDB](https://github.com/az-hasan/DREAM).
+Since DREAM uses the [rdf3x-0.3.8](https://code.google.com/p/rdf3x/downloads/detail?name=rdf3x-0.3.8.zip&can=2&q=) engine, any database you use must be loadable and query-able by rdf3x. We have provided you with a small test database called [RDFDB](https://github.com/az-hasan/DREAM).
