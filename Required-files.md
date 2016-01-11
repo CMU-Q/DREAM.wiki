@@ -11,7 +11,7 @@ debug-level
 `path-to-your-database` - if your database is in the same folder as the DREAM executable, you just need to provide the name of your database.
 ***
 
-#### Queries
+##### Queries
 DREAM processes SPARQL queries. Here is a sample SPARQL query:
 
 ```
@@ -31,8 +31,8 @@ You can look at the [sample query](https://github.com/az-hasan/DREAM/tree/master
 ***
 ***
 
-### At all machines
-#### Database
+#### At all machines
+##### Database
 Since DREAM uses the [rdf3x-0.3.8](https://code.google.com/p/rdf3x/downloads/detail?name=rdf3x-0.3.8.zip&can=2&q=) engine, any database you use must be loaded into, and query-able by rdf3x. A small database called [RDFDB](https://github.com/az-hasan/DREAM) containing LUBM data has been provided as a sample.
 
 You must copy your database to all your slave machines. Your database must be available at the same path on all machines. You can do this by issuing an `scp` command as follows (if your current folder is your DREAM directory and your `databases` folder is a subfolder of your DREAM directory):
@@ -41,7 +41,14 @@ You must copy your database to all your slave machines. Your database must be av
 ```
 ***
 
-#### machinefile
+#### rdf3x binaries
+The rdf3x engine as part of DREAM. The unpacked binaries `id2name` and `rdf3xquery` are provided to you, and must be copied to the master, and all slave machines.
+***
+***
+
+#### At master
+
+##### machinefile
 Your machinefile must contain a list of the names of the machines you will be using, one per line. If your setup consists of your client, the master and two slaves (slave1 and slave2), your machine file will have:
 
 ```
@@ -53,7 +60,4 @@ Your machinefile must contain a list of the names of the machines you will be us
 Your machinefile must be available on your master machine, in the same folder as the dream executable. A [sample machinefile](https://github.com/az-hasan/DREAM/blob/master/machinefile) has been provided.
 ***
 
-#### rdf3x binaries
-The rdf3x engine as part of DREAM. The unpacked binaries `id2name` and `rdf3xquery` are provided to you, and must be copied to the master, and all slave machines.
-
-#### stats files (optional)
+##### stats files (optional)
