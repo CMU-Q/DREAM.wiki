@@ -1,10 +1,42 @@
-You must have correctly installed all [dependencies](https://github.com/az-hasan/DREAM/wiki/Installation). After downloading [DREAM](https://github.com/az-hasan/DREAM), use [this]() to build the program. After those steps have been completed, use the following page to help you run it.
+This step assumes all [dependencies](https://github.com/az-hasan/DREAM/wiki/Installation) have been successfully installed. After downloading [DREAM](https://github.com/az-hasan/DREAM), the program needs to be [compiled and copied](https://github.com/az-hasan/DREAM/wiki/Compiling-and-Copying). After those steps have been completed, use the following page to help you run DREAM.
 
-You will need to provide DREAM with an [input file](https://github.com/az-hasan/DREAM/wiki/Running-DREAM#input-file) and the [database](https://github.com/az-hasan/DREAM/wiki/Running-DREAM#database) you want to query.
-
+You run DREAM by issuing the following command, where [input file](https://github.com/az-hasan/DREAM/wiki/Running-DREAM#input-file) and [machinefile]() are provided by you:
+```
+    mpiexec -f machinefile ./dream input.txt
+```
 
 ### Input file
 
+Your input file needs to have the following format:
 
-### Database
+query-number
+directory-containing-your-queries
+path-to-your-database
+debug-level
+
+path-to-your-database - if your database is in the same folder as the DREAM executable, you just need to provide the name of your database.
+
+
+#### Queries
+DREAM processes SPARQL queries. Here is a sample SPARQL query:
+
+```
+    select ?A ?B ?C ?D where {
+        ?A <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://swat.cse.lehigh.edu/onto/univ-bench.owl#FullProfessor> . 
+        ?A <http://swat.cse.lehigh.edu/onto/univ-bench.owl#worksFor> <http://www.Department0.University0.edu> . 
+        ?A <http://swat.cse.lehigh.edu/onto/univ-bench.owl#name> ?B . 
+        ?A <http://swat.cse.lehigh.edu/onto/univ-bench.owl#emailAddress> ?C . 
+        ?A <http://swat.cse.lehigh.edu/onto/univ-bench.owl#telephone> ?D}
+```
+
+You will need to save your query in a **query file**, named **_QueryX_**, where **_X_** is the query number. For example, the above query can be saved in a file called Query4.
+
+Your query files need to be in a folder. You will provide the path to this folder in your [input file](). Your query files need to be named QueryX where X is the query number. For a list of LUBM queries you can check [here](http://swat.cse.lehigh.edu/projects/lubm/).
+
+
+
+#### Database
 Since DREAM uses the [rdf3x-0.3.8](https://code.google.com/p/rdf3x/downloads/detail?name=rdf3x-0.3.8.zip&can=2&q=) engine, any database you use must be loadable and query-able by rdf3x. We have provided you with a small test database called [RDFDB](https://github.com/az-hasan/DREAM).
+
+
+### machinefile
