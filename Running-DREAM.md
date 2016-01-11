@@ -8,14 +8,14 @@ You run DREAM by issuing the following command, where [input file](https://githu
 
 #### Input file
 
-Your input file must be available at the client machine. The input file needs to have the following format:
-
+Your input file must be available at the client machine. The input file needs to contain the following:
+```
 query-number
 directory-containing-your-queries
 path-to-your-database
 debug-level
-
-path-to-your-database - if your database is in the same folder as the DREAM executable, you just need to provide the name of your database.
+```
+`path-to-your-database` - if your database is in the same folder as the DREAM executable, you just need to provide the name of your database.
 ***
 
 #### Queries
@@ -38,7 +38,7 @@ Your query files need to be in a folder. You will provide the path to this folde
 #### Database
 Since DREAM uses the [rdf3x-0.3.8](https://code.google.com/p/rdf3x/downloads/detail?name=rdf3x-0.3.8.zip&can=2&q=) engine, any database you use must be loadable and query-able by rdf3x. We have provided you with a small test database called [RDFDB](https://github.com/az-hasan/DREAM).
 
-You must copy your database to all your slave machines. Your database must be available at the same path on all machines. You can do this by issuing an `scp` command (if your current folder is your DREAM directory and your `databases` folder is a subfolder of your DREAM directory):
+You must copy your database to all your slave machines. Your database must be available at the same path on all machines. You can do this by issuing an `scp` command as follows (if your current folder is your DREAM directory and your `databases` folder is a subfolder of your DREAM directory):
 ```
     scp ./databases/myDB host3:/path-to-DREAM-directory/DREAM/databases/myDB
 ```
@@ -53,4 +53,4 @@ Your machinefile must contain a list of the names of the machines you will be us
     slave1.full.domain
     slave2.full.domain
 ```
-Your machinefile must be available on your master machine.
+Your machinefile must be available on your master machine, in the same folder as the dream executable.
