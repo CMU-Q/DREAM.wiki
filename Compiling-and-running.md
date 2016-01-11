@@ -1,0 +1,17 @@
+##Compiling and Copying
+
+To compile DREAM, use the `make` command in the `./DREAM` directory of the master machine (this will be the first machine listed in your [machinefile](https://github.com/az-hasan/DREAM/wiki)). 
+
+Then, copy the `dream` executable to all the other machines you will be using. You can do this by issuing an `scp` command from within the directory that contains the executable. An example of how to do so is given below: 
+```
+    scp dream host3:/path-to-DREAM-directory/DREAM/dream
+```
+
+This step assumes all [dependencies](https://github.com/az-hasan/DREAM/wiki/Installation) have been successfully installed. After downloading [DREAM](https://github.com/az-hasan/DREAM), the program needs to be [compiled and copied](https://github.com/az-hasan/DREAM/wiki/Compiling-and-Copying). After those steps have been completed, use the following page to help you run DREAM.
+
+You run DREAM by issuing the following command, where [input file](https://github.com/az-hasan/DREAM/wiki/Running-DREAM#input-file) and [machinefile](https://github.com/az-hasan/DREAM/wiki/Running-DREAM#machinefile) are provided by you:
+```
+    mpiexec -f machinefile ./dream input.txt
+```
+***
+Your output will be in the form of a text file.
