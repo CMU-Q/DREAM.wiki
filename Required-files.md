@@ -4,8 +4,7 @@ Since DREAM uses the [rdf3x-0.3.8](https://code.google.com/p/rdf3x/downloads/det
 
 You must copy your database to all your slave machines. Your database must be available at the same path on all machines. You can do this by issuing an `scp` command as follows (if your current folder is your DREAM directory and your `databases` folder is a subfolder of your DREAM directory):
 ```
-    scp ./databases/myDB host3:/path-to-DREAM-directory/DREAM/databases/myDB
-```
+    scp ./databases/myDB host3:/path-to-DREAM-directory/DREAM/databases/myDB```
 
 ##### rdf3x binaries
 The rdf3x engine as part of DREAM. The unpacked binaries `id2name` and `rdf3xquery` are provided to you, and must be copied to the master, and all slave machines.
