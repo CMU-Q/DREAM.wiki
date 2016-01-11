@@ -24,7 +24,9 @@ DREAM processes SPARQL queries. Here is a sample SPARQL query:
 ```
 
 You will need to save your query in a **query file**, named _QueryX_, where _X_ is the query number. For example, the above query can be saved in a file called Query4.  
-Your query files need to be in a folder. You will provide the path to this folder in your [input file](https://github.com/az-hasan/DREAM/wiki/Required-files#input-file). Your query folder (as well as your input file) must be available on your client machine.  
+
+Your query files need to be in a folder. You will provide the path to this folder in your [input file](https://github.com/az-hasan/DREAM/wiki/Required-files#input-file). Your query folder (as well as your input file) must be available on your client machine. 
+ 
 You can look at the [sample query](https://github.com/az-hasan/DREAM/tree/master/LUBMQueries) or look at a list of [LUBM](http://swat.cse.lehigh.edu/projects/lubm/) queries.
 ***
 
