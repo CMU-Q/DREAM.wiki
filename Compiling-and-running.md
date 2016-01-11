@@ -1,4 +1,4 @@
-##Compiling and Copying
+### Compiling 
 
 To compile DREAM, use the `make` command in the `./DREAM` directory of the master machine (this will be the first machine listed in your [machinefile](https://github.com/az-hasan/DREAM/wiki)). 
 
