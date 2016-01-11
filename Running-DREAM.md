@@ -4,6 +4,9 @@ You run DREAM by issuing the following command, where [input file](https://githu
 ```
     mpiexec -f machinefile ./dream input.txt
 ```
+
+Your output will be in the form of a text file.
+
 ***
 
 #### Input file
