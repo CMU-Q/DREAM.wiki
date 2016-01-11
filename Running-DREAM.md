@@ -39,7 +39,7 @@ Your query files need to be in a folder. You will provide the path to this folde
 ***
 
 #### Database
-Since DREAM uses the [rdf3x-0.3.8](https://code.google.com/p/rdf3x/downloads/detail?name=rdf3x-0.3.8.zip&can=2&q=) engine, any database you use must be loadable and query-able by rdf3x. We have provided you with a small test database called [RDFDB](https://github.com/az-hasan/DREAM).
+Since DREAM uses the [rdf3x-0.3.8](https://code.google.com/p/rdf3x/downloads/detail?name=rdf3x-0.3.8.zip&can=2&q=) engine, any database you use must be loadable and query-able by rdf3x. A small database called [RDFDB](https://github.com/az-hasan/DREAM) has been provided as a sample.
 
 You must copy your database to all your slave machines. Your database must be available at the same path on all machines. You can do this by issuing an `scp` command as follows (if your current folder is your DREAM directory and your `databases` folder is a subfolder of your DREAM directory):
 ```
