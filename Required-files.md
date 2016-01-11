@@ -24,12 +24,12 @@ DREAM processes SPARQL queries. Here is a sample SPARQL query:
 ```
 
 You will need to save your query in a **query file**, named _QueryX_, where _X_ is the query number. For example, the above query can be saved in a file called Query4. 
-Your query files need to be in a folder. You will provide the path to this folder in your [input file](https://github.com/az-hasan/DREAM/wiki/Running-DREAM#input-file). Your query folder (as well as your input file) must be available on your client machine.
+Your query files need to be in a folder. You will provide the path to this folder in your [input file](https://github.com/az-hasan/DREAM/wiki/Required-files#input-file). Your query folder (as well as your input file) must be available on your client machine.
 You can look at the [sample query](https://github.com/az-hasan/DREAM/tree/master/LUBMQueries) or look at a list of [LUBM](http://swat.cse.lehigh.edu/projects/lubm/) queries.
 ***
 
 #### Database
-Since DREAM uses the [rdf3x-0.3.8](https://code.google.com/p/rdf3x/downloads/detail?name=rdf3x-0.3.8.zip&can=2&q=) engine, any database you use must be loadable and query-able by rdf3x. A small database called [RDFDB](https://github.com/az-hasan/DREAM) has been provided as a sample.
+Since DREAM uses the [rdf3x-0.3.8](https://code.google.com/p/rdf3x/downloads/detail?name=rdf3x-0.3.8.zip&can=2&q=) engine, any database you use must be loaded into, and query-able by rdf3x. A small database called [RDFDB](https://github.com/az-hasan/DREAM) has been provided as a sample.
 
 You must copy your database to all your slave machines. Your database must be available at the same path on all machines. You can do this by issuing an `scp` command as follows (if your current folder is your DREAM directory and your `databases` folder is a subfolder of your DREAM directory):
 ```
