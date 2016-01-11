@@ -46,8 +46,10 @@ Your machinefile must contain a list of the names of the machines you will be us
     slave1.full.domain
     slave2.full.domain
 ```
-Your machinefile must be available on your master machine, in the same folder as the dream executable.
+Your machinefile must be available on your master machine, in the same folder as the dream executable. A [sample machinefile](https://github.com/az-hasan/DREAM/blob/master/machinefile) has been provided.
 ***
 
 #### rdf3x binaries
 The rdf3x engine as part of DREAM. The unpacked binaries `id2name` and `rdf3xquery` are provided to you, and must be copied to the master, and all slave machines.
+
+#### stats files (optional)
