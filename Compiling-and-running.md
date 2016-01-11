@@ -8,12 +8,13 @@ Then, copy the `dream` executable to all the other machines you will be using. Y
 ```
 ***
 
-### Compiling
-This step assumes all [dependencies](https://github.com/az-hasan/DREAM/wiki/Installation) have been successfully installed. After downloading [DREAM](https://github.com/az-hasan/DREAM), the program needs to be [compiled and copied](https://github.com/az-hasan/DREAM/wiki/Compiling-and-Copying). After those steps have been completed, use the following page to help you run DREAM.
+### Running
+This step assumes all [dependencies](https://github.com/az-hasan/DREAM/wiki/Installation) have been successfully installed. After downloading [DREAM](https://github.com/az-hasan/DREAM), the program needs to be [compiled and copied](https://github.com/az-hasan/DREAM/wiki/Compiling-and-running#compiling) using the previous step. After those steps have been completed, use the following to help you run DREAM.
 
-You run DREAM by issuing the following command, where [input file](https://github.com/az-hasan/DREAM/wiki/Running-DREAM#input-file) and [machinefile](https://github.com/az-hasan/DREAM/wiki/Running-DREAM#machinefile) are provided by you:
+You run DREAM by issuing the following command, where [input file](https://github.com/az-hasan/DREAM/wiki/Required-files#input-file) and [machinefile](https://github.com/az-hasan/DREAM/wiki/Required-files#machinefile) are provided by you:
 ```
     mpiexec -f machinefile ./dream input.txt
 ```
 ***
+
 Your output will be in the form of a text file.
