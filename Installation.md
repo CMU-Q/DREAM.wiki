@@ -1,13 +1,14 @@
 DREAM is run on a cluster of machines on a server. Ensure you have met the following requirements on **ALL** the machines you plan to run DREAM on.
 
-### System Requirements
+#### System Requirements
 
-#### Operating System  
+##### Operating System  
 We recommend installing Ubuntu 14.04.3 LTS (Trusty Tahr). You can find instructions on how to do so here: [Ubuntu](http://www.ubuntu.com/)
+***
 
-### Required Libraries
+#### Required Libraries
 
-#### g++  
+##### g++  
 g++ 4.8 needs to be installed on your machines. You can do this by doing the following:
 ```
     sudo apt-get update
@@ -15,20 +16,20 @@ g++ 4.8 needs to be installed on your machines. You can do this by doing the fol
     sudo apt-get install build-essential
 ```  
   
-#### Thread Building Blocks (libtbb)  
+##### Thread Building Blocks (libtbb)  
 You can install [Intel's TBB](https://www.threadingbuildingblocks.org/) using:
 ```
     sudo apt-get install libtbb-dev
 ```  
   
-#### Boost C++ libraries (libboost)  
+##### Boost C++ libraries (libboost)  
 You can install [Boost](http://www.boost.org/) using:
 ```
     sudo apt-get install libboost-all-dev
 ```  
 Note that Boost automatically installs Open MPI. We will be using MPICH, so it is important that you install it as directed in the following section, **after** installing Boost.  
   
-#### MPICH  
+##### MPICH  
 Since we will be using [MPICH-3.1.4](http://www.mpich.org/), you will have to ensure password-less ssh access between all the machines on your cluster. [You can find out how to do this here.](http://www.drugdesign.gr/blog/how-to-setup-passwordless-ssh-access-between-nodes-in-a-cluster)
 
 After password-less ssh has been set up on your cluster, follow these steps to install MPICH on each machine.
