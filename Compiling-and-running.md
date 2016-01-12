@@ -17,6 +17,7 @@ You run DREAM by issuing the following command, where [input file](https://githu
 ```
 ***
 
+### Output
 Your output will be in the form of a text file named _Result-QX_, where _X_ is the query number. The query results will look something like [this](https://github.com/az-hasan/DREAM/blob/master/Result-Q2):
 
 ```
