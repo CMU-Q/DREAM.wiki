@@ -1,4 +1,4 @@
-DREAM is run on a cluster of machines on a server. Ensure you have met the following requirements on **ALL** the machines you plan to run DREAM on.
+DREAM is run on a cluster of machines on a server. lease make sure that you use enough machines to run the queries. As an example, you will need to use 3 machines for the sample files provided. Ensure you have met the following requirements on **ALL** the machines you plan to run DREAM on.
 
 #### System Requirements
 
