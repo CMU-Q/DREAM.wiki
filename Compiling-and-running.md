@@ -21,12 +21,12 @@ You run DREAM by issuing the following command, where [input file](https://githu
 Your output will be in the form of a text file named _Result-QX_, where _X_ is the query number. The query results will look something like [this](https://github.com/az-hasan/DREAM/blob/master/Result-Q2):
 
 ```
-   <empty result>
+<empty result>
 ```
 or [this](https://github.com/az-hasan/DREAM/blob/master/Result-Q4):
 
 ```
-    <http://www.Department0.University0.edu/FullProfessor4> "FullProfessor4" "FullProfessor4@Department0.University0.edu" "xxx-xxx-xxxx"
+<http://www.Department0.University0.edu/FullProfessor4> "FullProfessor4" "FullProfessor4@Department0.University0.edu" "xxx-xxx-xxxx"
 <http://www.Department0.University0.edu/FullProfessor2> "FullProfessor2" "FullProfessor2@Department0.University0.edu" "xxx-xxx-xxxx"
 <http://www.Department0.University0.edu/FullProfessor8> "FullProfessor8" "FullProfessor8@Department0.University0.edu" "xxx-xxx-xxxx"
 .
