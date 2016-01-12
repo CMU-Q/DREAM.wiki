@@ -10,6 +10,9 @@ You must copy your database to all your slave machines. Your database must be av
 
 ##### rdf3x binaries
 The rdf3x engine as part of DREAM. The unpacked binaries `id2name` and `rdf3xquery` are provided to you, and must be copied to the master, and all slave machines, to the same directory as your dream executable.
+
+##### dream executable
+A copy of the [dream executable](https://github.com/az-hasan/DREAM/wiki/Compiling-and-running#compiling) needs to be available at all machines
 ***
 
 #### At master
