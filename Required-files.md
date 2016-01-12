@@ -29,6 +29,9 @@ Your machinefile must contain a list of the names of the machines you will be us
 Please make sure that you use enough machines to run the queries. As an example, you will need to use 3 machines for the sample files provided. Your machinefile must be called `machinefile` and should be available on your master machine, in the same folder as the dream executable. A [sample machinefile](https://github.com/az-hasan/DREAM/blob/master/machinefile) has been provided.
 
 ##### stats files (optional)
+Collected statistics are used by DREAM when deciding how to run a query. Statistics are dependent on the size of your [database](https://github.com/az-hasan/DREAM/wiki/Required-files#database). Your stats files will need to be in a folder, the path to which you will provide in your [input file](https://github.com/az-hasan/DREAM/wiki/Required-files#input-file). If stats files do not already exist, they will be calculated and stored in the folder that you provide.
+Note that this means you must provide a folder that will contain your stats files even if you do not have existing stats files for your query.
+[Sample stats files](https://github.com/az-hasan/DREAM/tree/master/LUBMStats-RDFDB) have been provided.
 ***
 
 #### At client
