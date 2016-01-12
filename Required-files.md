@@ -45,11 +45,26 @@ debug-level = 0, 1, 2 or 3
 ```
 
 `query-number` - should have the number of your [query](https://github.com/az-hasan/DREAM/wiki/Required-files#queries). For example, if your query file is called _Query4_, query-number would be _4_.
+
 `should-get-network-speed` - 1 if you want to get your network speed or 0 if you want to use the default network speed
+
 `path-to-folder-containing-queries` - provide the path to the folder containing _Query4_.
+
 `path-to-folder-containing-stats-files` - provide the path to the folder containing your [stats files](https://github.com/az-hasan/DREAM/wiki/Required-files#stats-files-optional).
+
 `path-to-database` - if your database is in the same folder as the DREAM executable, you just need to provide the name of your database.
+
 `debug-level` - 0, 1, 2 or 3 depending on how much information you want to print. 0 gives the least information, while 3 gives the most.
+
+A [sample input file](https://github.com/az-hasan/DREAM/blob/master/input.txt) would look like this:
+```
+2
+0
+./LUBMQueries
+./LUBMStats-RDFDB
+./databases/RDFDB
+0
+```
 
 ##### Queries
 DREAM processes SPARQL queries. Here is a sample SPARQL query:
