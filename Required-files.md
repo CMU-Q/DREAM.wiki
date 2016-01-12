@@ -37,11 +37,19 @@ Your machinefile must be called `machinefile` and should be available on your ma
 Your input file must be available at the client machine. The input file needs to contain the following:
 ```
 query-number
-directory-containing-your-queries
-path-to-your-database
-debug-level
+should-get-network-speed = 1 (get network speed) or 0 (use default)
+path-to-folder-containing-queries
+path-to-folder-containing-stats-files
+path-to-database
+debug-level = 0, 1, 2 or 3
 ```
-`path-to-your-database` - if your database is in the same folder as the DREAM executable, you just need to provide the name of your database.
+
+`query-number` - should have the number of your [query](https://github.com/az-hasan/DREAM/wiki/Required-files#queries). For example, if your query file is called _Query4_, query-number would be _4_.
+`should-get-network-speed` - 1 if you want to get your network speed or 0 if you want to use the default network speed
+`path-to-folder-containing-queries` - provide the path to the folder containing _Query4_.
+`path-to-folder-containing-stats-files` - provide the path to the folder containing your [stats files](https://github.com/az-hasan/DREAM/wiki/Required-files#stats-files-optional).
+`path-to-database` - if your database is in the same folder as the DREAM executable, you just need to provide the name of your database.
+`debug-level` - 0, 1, 2 or 3 depending on how much information you want to print. 0 gives the least information, while 3 gives the most.
 
 ##### Queries
 DREAM processes SPARQL queries. Here is a sample SPARQL query:
