@@ -26,7 +26,7 @@ Your machinefile must contain a list of the names of the machines you will be us
     slave1.full.domain
     slave2.full.domain
 ```
-Your machinefile must be called `machinefile` and should be available on your master machine, in the same folder as the dream executable. A [sample machinefile](https://github.com/az-hasan/DREAM/blob/master/machinefile) has been provided.
+Please make sure that you use enough machines to run the queries. As an example, you will need to use 3 machines for the sample files provided. Your machinefile must be called `machinefile` and should be available on your master machine, in the same folder as the dream executable. A [sample machinefile](https://github.com/az-hasan/DREAM/blob/master/machinefile) has been provided.
 
 ##### stats files (optional)
 ***
