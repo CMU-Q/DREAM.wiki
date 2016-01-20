@@ -25,8 +25,9 @@ Your machinefile must contain a list of the names of the machines you will be us
     client.full.domain
     slave1.full.domain
     slave2.full.domain
+    slave3.full.domain
 ```
-Please make sure that you use enough machines to run the queries. As an example, you will need to use 3 machines for the sample files provided. Your machinefile must be called `machinefile` and should be available on your master machine, in the same folder as the dream executable. A [sample machinefile](https://github.com/az-hasan/DREAM/blob/master/machinefile) has been provided.
+Please make sure that you use enough machines to run the queries. As an example, you will need to use 5 machines for the sample files provided (including 1 master and 1 client). Your machinefile should be available on your master machine, in the same folder as the dream executable. You may call your machinefile anything as long as you include it in your [input file](https://github.com/az-hasan/DREAM/wiki/Required-files#input-file). A [sample machinefile](https://github.com/az-hasan/DREAM/blob/master/machinefile) has been provided.
 
 ##### stats files (optional)
 Collected statistics are used by DREAM when deciding how to run a query. Statistics are dependent on the size of your [database](https://github.com/az-hasan/DREAM/wiki/Required-files#database). Your stats files will need to be in a folder, the path to which you will provide in your [input file](https://github.com/az-hasan/DREAM/wiki/Required-files#input-file). If stats files do not already exist, they will be calculated and stored in the folder that you provide.
@@ -43,6 +44,7 @@ Your input file must be available at the client machine. The input file needs to
 ```
 query-number
 should-get-network-speed = 1 (get network speed) or 0 (use default)
+path-to-machinefile
 path-to-folder-containing-queries
 path-to-folder-containing-stats-files
 path-to-database
@@ -52,6 +54,8 @@ debug-level = 0, 1, 2 or 3
 `query-number` - should have the number of your [query](https://github.com/az-hasan/DREAM/wiki/Required-files#queries). For example, if your query file is called _Query4_, query-number would be _4_.
 
 `should-get-network-speed` - 1 if you want to get your network speed or 0 if you want to use the default network speed
+
+`path-to-machinefile` - if your [machinefile](https://github.com/CMU-Q/DREAM/wiki/Required-files#machinefile) is in the same folder as the DREAM executable, just provide the name of your machinefile 
 
 `path-to-folder-containing-queries` - provide the path to the folder containing _Query4_.
 
@@ -65,6 +69,7 @@ A [sample input file](https://github.com/az-hasan/DREAM/blob/master/input.txt) w
 ```
 2
 0
+machinefile
 ./LUBMQueries
 ./LUBMStats-RDFDB
 ./databases/RDFDB
