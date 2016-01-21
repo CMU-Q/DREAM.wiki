@@ -63,7 +63,7 @@ debug-level = 0, 1, 2 or 3
 
 `path-to-database` - if your database is in the same folder as the DREAM executable, you just need to provide the name of your database.
 
-`debug-level` - 0, 1, 2 or 3 depending on how much information you want to print. 0 gives the least information, while 3 gives the most.
+`debug-level` - 0, 1, 2 or 3 depending on what information you want to print. `0` to not display any errors, `1` to view miscellaneous errors, `2` to view errors regarding MPI communication and `3` to view errors regarding the query planning stage.
 
 A [sample input file](https://github.com/az-hasan/DREAM/blob/master/input.txt) would look like this:
 ```
